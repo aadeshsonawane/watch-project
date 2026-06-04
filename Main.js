@@ -16,7 +16,7 @@
   });
   searchClose.addEventListener('click', () => searchBar.classList.remove('active'));
 
-  // Mobile menu
+
   const hamburgerBtn   = document.getElementById('hamburgerBtn');
   const mobileOverlay  = document.getElementById('mobileOverlay');
   const overlayClose   = document.getElementById('overlayClose');
