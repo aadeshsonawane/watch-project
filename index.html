@@ -8,13 +8,14 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+ <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
 
 <header class="site-header" id="siteHeader">
   <div class="header-inner">
-
-    <!-- Logo -->
     <a href="#" class="logo">
       <span class="logo-text">AURUM</span>
     </a>
@@ -39,12 +40,6 @@
     </div>
 
   </div>
-
-  <!-- Search Bar (hidden by default) -->
-  <div class="search-bar" id="searchBar">
-    <input type="text" placeholder="Search timepieces…" id="searchInput">
-    <button class="search-close" id="searchClose"><i class="bi bi-x-lg"></i></button>
-  </div>
 </header>
 
 <div class="mobile-overlay" id="mobileOverlay">
@@ -58,7 +53,8 @@
   <p class="overlay-tagline">Timeless Luxury Redefined</p>
 </div>
 
-<!-- ===== HERO ===== -->
+
+
 <section class="hero">
   <video autoplay muted loop playsinline>
     <source src="./waches1.mp4" type="video/mp4">
@@ -71,69 +67,126 @@
     </div>
   </div>
 </section>
-<!-- ___________________________________________________ -->
 
-<section class="collection bg-dark" id="collection">
-  <div class="container-fluid">
-    <div class="section-label">— Our Timepieces —</div>
-    <h2 class="section-title">Featured Collection</h2>
-    <p class="section-sub">Each piece a testament to obsessive precision and enduring beauty.</p>
- 
-    <div class="collection-grid">
- 
-      <div class="watch-card">
-        <div class="card-img-wrap">
-          <img src="./photos/photo-3.jpeg" alt="Royal Chronograph">
-          <div class="card-overlay">
-            <a href="#" class="card-cta">View Details</a>
-          </div>
-        </div>
-        <div class="card-body">
-          <h3 class="card-name">Royal Chronograph</h3>
-          <p class="card-desc">Swiss automatic movement, sapphire crystal, 72hr power reserve.</p>
-          <div class="card-footer">
-            <span class="card-price">$12,500</span>
-            <span class="card-tag">Bestseller</span>
-          </div>
-        </div>
-      </div>
- 
-    
-      <div class="watch-card">
-        <div class="card-img-wrap">
-          <img src="./photos/photo-2.jpeg" alt="Noir Tourbillon">
-          <div class="card-overlay">
-            <a href="#" class="card-cta">View Details</a>
-          </div>
-        </div>
-        <div class="card-body">
-          <h3 class="card-name">Noir Tourbillon</h3>
-          <p class="card-desc">Hand-finished tourbillon, DLC-coated titanium case, 120hr reserve.</p>
-          <div class="card-footer">
-            <span class="card-price">$38,000</span>
-            <span class="card-tag">Limited</span>
+<!-- Latest News Section -->
+<section class="latest-news py-5 bg-black text-white">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="display-5 fw-bold">Latest News</h2>
+      <p class="text-secondary">Discover the latest stories from the world of luxury watchmaking.</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card bg-dark text-white border-0 h-100">
+          <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=800"
+            class="card-img-top" alt="Watch News">
+          <div class="card-body">
+            <small class="text-warning">05 June 2026</small>
+            <h5 class="card-title mt-2">
+              New RM Collection Unveiled at Geneva
+            </h5>
           </div>
         </div>
       </div>
- 
-      <div class="watch-card">
-        <div class="card-img-wrap">
-          <img src="./photos/photo-1.jpeg" alt="Ivory Dress Watch">
-          <div class="card-overlay">
-            <a href="#" class="card-cta">View Details</a>
-          </div>
-        </div>
-        <div class="card-body">
-          <h3 class="card-name">Ivory Dress Watch</h3>
-          <p class="card-desc">Ultra-thin profile, white gold case, hand-guilloché ivory dial.</p>
-          <div class="card-footer">
-            <span class="card-price">$21,000</span>
-            <span class="card-tag">New Arrival</span>
+
+      <div class="col-md-4">
+        <div class="card bg-dark text-white border-0 h-100">
+          <img src="https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?w=800"
+            class="card-img-top" alt="Luxury Watch">
+          <div class="card-body">
+            <small class="text-warning">28 May 2026</small>
+            <h5 class="card-title mt-2">
+              The Art of Swiss Watch Craftsmanship
+            </h5>
           </div>
         </div>
       </div>
+
+      <div class="col-md-4">
+        <div class="card bg-dark text-white border-0 h-100">
+          <img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade?w=800"
+            class="card-img-top" alt="Richard Mille">
+          <div class="card-body">
+            <small class="text-warning">20 May 2026</small>
+            <h5 class="card-title mt-2">
+              Ferrari & Richard Mille Continue Partnership
+            </h5>
+          </div>
+        </div>
+      </div>
+
+    </div>
   </div>
 </section>
+
+
+<footer class="bg-dark">
+            <div class="">
+                <h2 class="text-white fw-bold text-center"> RICHARD MILLE </h2>
+
+            </div>
+            <div class="foot2Div">
+                <div class="foot2Box">
+                    <div class="h1Div">
+                        <h1>Our Products</h1>
+                    </div>
+                    <div class="listDiv">
+                        <a href="#">Ferrari</a> <br>
+                        <br>
+                        <a href="#">Richard mille </a>
+                    </div>
+                </div>
+
+                <div class="foot2Box">
+                    <div class="h1Div">
+                        <h1>Have a question?</h1>
+                    </div>
+                    <div class="listDiv">
+                        <a href="#">Frequently Asked Questions</a> <br>
+                        <br>
+                        <a href="#">Contact Us</a>
+                    </div>
+                </div>
+
+                <div class="foot2Box">
+                    <div class="h1Div">
+                        <h1>Information</h1>
+                    </div>
+                    <div class="listDiv">
+                        <a href="#">Technical Requirements</a> <br>
+                        <br>
+                        <a href="#">Privacy Policy</a> <br> <br>
+                        <a href="#">Cookie Policy</a> <br> <br>
+                        <a href="#">Legal Aspects</a>
+                    </div>
+                </div>
+
+                <div class="foot2Box">
+                    <div class="h1Div">
+                        <h1>Follow us on</h1>
+                    </div>
+                    <div class="listDiv">
+                        <a class="lastLogo" style="color: goldenrod;" href="#"><i
+                                class="fa-brands fa-square-facebook"></i> </a>
+                        <a href="#">facebook</a>
+                        <br>
+
+                        <a class="lastLogo" style="color: goldenrod;" href="#"><i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#">instagram</a>
+                        <br>
+
+                        <a class="lastLogo" style="color: goldenrod;" href="#"><i class="fa-brands fa-youtube"></i> </a>
+                        <a href="#">YouTube</a>
+
+                    </div>
+                </div>
+            </div>
+            <i class="bi bi-1-circle"></i>
+        </footer>
+
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="Main.js"></script>
