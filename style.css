@@ -588,3 +588,26 @@ footer .foot3Div{
     height:250px;
     object-fit:cover;
 }
+
+.watch-showcase{
+    background:#000;
+}
+
+.watch-showcase img{
+    height:500px;
+    object-fit:cover;
+}
+
+.watch-showcase h2{
+    font-size:3rem;
+    font-weight:700;
+}
+
+.watch-showcase p{
+    line-height:1.8;
+}
+
+.carousel-control-prev,
+.carousel-control-next{
+    width:5%;
+}
