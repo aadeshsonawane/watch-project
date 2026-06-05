@@ -1,372 +1,532 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Luxury Watches</title>
-<link rel="stylesheet" href="style.css">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
- <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Watches</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
-<body>
 
-<header class="site-header" id="siteHeader">
-  <div class="header-inner">
-    <a href="#" class="logo">
-      <span class="logo-text">AURUM</span>
-    </a>
+<body class="light-theme">
 
-    <!-- Desktop Nav -->
-    <nav class="desktop-nav">
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <span class="logo-text">AURUM</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="desktop-nav">
+        <a href="#">Collections</a>
+        <a href="#">Craftsmanship</a>
+        <a href="#">Heritage</a>
+        <a href="#">Boutiques</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn search-btn" id="searchToggle" aria-label="Search">
+          <i class="bi bi-search"></i>
+        </button>
+        <button class="icon-btn" id="themeToggle" aria-label="Theme Toggle">
+          <i class="bi bi-moon-fill"></i>
+        </button>
+        <button class="icon-btn hamburger-btn" id="hamburgerBtn" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <div class="mobile-overlay" id="mobileOverlay">
+    <button class="overlay-close" id="overlayClose"><i class="bi bi-x-lg"></i></button>
+    <nav class="mobile-nav">
       <a href="#">Collections</a>
       <a href="#">Craftsmanship</a>
       <a href="#">Heritage</a>
       <a href="#">Boutiques</a>
     </nav>
-
-    <div class="header-actions">
-      <button class="icon-btn search-btn" id="searchToggle" aria-label="Search">
-        <i class="bi bi-search"></i>
-      </button>
-      <button class="icon-btn hamburger-btn" id="hamburgerBtn" aria-label="Menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-    </div>
-
+    <p class="overlay-tagline">Timeless Luxury Redefined</p>
   </div>
-</header>
-
-<div class="mobile-overlay" id="mobileOverlay">
-  <button class="overlay-close" id="overlayClose"><i class="bi bi-x-lg"></i></button>
-  <nav class="mobile-nav">
-    <a href="#">Collections</a>
-    <a href="#">Craftsmanship</a>
-    <a href="#">Heritage</a>
-    <a href="#">Boutiques</a>
-  </nav>
-  <p class="overlay-tagline">Timeless Luxury Redefined</p>
-</div>
 
 
 
-<section class="hero">
-  <video autoplay muted loop playsinline>
-    <source src="./waches1.mp4" type="video/mp4">
-  </video>
-  <div class="container hero-content">
-    <div>
-      <h1>Timeless Luxury Redefined</h1>
-      <p>Precision crafted watches for leaders.</p>
-      <a href="#" class="btn-gold">Explore Collection</a>
+  <section class="hero">
+    <video autoplay muted loop playsinline>
+      <source src="./waches1.mp4" type="video/mp4">
+    </video>
+    <div class="container hero-content">
+      <div>
+        <h1>Timeless Luxury Redefined</h1>
+        <p>Precision crafted watches for leaders.</p>
+        <a href="#" class="btn-gold">Explore Collection</a>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- Featured Partners Section -->
-<section class="featured-partners py-5 bg-dark text-white">
+
+  <section class="featured-collection py-5 bg-black text-white">
     <div class="container">
 
-        <div class="text-center mb-5">
-            <h2 class="display-5 fw-bold">Featured Partners</h2>
-            <p class="text-secondary">
-                Athletes and brands who embody excellence.
-            </p>
-        </div>
+      <div class="text-center mb-5">
+        <h2 class="display-5 fw-bold">Featured Collection</h2>
+        <p class="text-secondary">
+          Discover our most iconic timepieces.
+        </p>
+      </div>
 
-        <div class="row g-4">
+      <div class="row g-4">
 
-            <!-- Partner 1 -->
-            <div class="col-md-3">
-                <div class="partner-card text-center">
-                    <img src="images/athlete1.jpg"
-                         class="img-fluid rounded"
-                         alt="Athlete">
-                    <h5 class="mt-3">Rafael Nadal</h5>
-                    <p class="text-secondary">Athlete Ambassador</p>
-                </div>
+        <!-- Card 1 -->
+        <div class="col-md-4">
+          <div class="watch-card">
+            <img src="./photos/photo-1.jpeg" alt="Watch">
+            <div class="watch-content">
+              <h4>RM 72-01</h4>
+              <p>Automatic Lifestyle Chronograph</p>
             </div>
-
-            <!-- Partner 2 -->
-            <div class="col-md-3">
-                <div class="partner-card text-center">
-                    <img src="images/athlete2.jpg"
-                         class="img-fluid rounded"
-                         alt="Athlete">
-                    <h5 class="mt-3">Charles Leclerc</h5>
-                    <p class="text-secondary">Formula 1 Partner</p>
-                </div>
-            </div>
-
-            <!-- Partner 3 -->
-            <div class="col-md-3">
-                <div class="partner-card text-center">
-                    <img src="images/ferrari.jpg"
-                         class="img-fluid rounded"
-                         alt="Ferrari">
-                    <h5 class="mt-3">Ferrari</h5>
-                    <p class="text-secondary">Official Brand Partner</p>
-                </div>
-            </div>
-
-            <!-- Partner 4 -->
-            <div class="col-md-3">
-                <div class="partner-card text-center">
-                    <img src="images/mclaren.jpg"
-                         class="img-fluid rounded"
-                         alt="McLaren">
-                    <h5 class="mt-3">McLaren</h5>
-                    <p class="text-secondary">Technology Partner</p>
-                </div>
-            </div>
-
-        </div>
-
-    </div>
-</section>
-
-
-<section class="watch-showcase py-5 bg-black text-white">
-  <div class="container">
-
-    <div class="text-center mb-5">
-      <h2 class="display-5 fw-bold">Watch Collection</h2>
-      <p class="text-secondary">Explore our finest luxury timepieces</p>
-    </div>
-
-    <div id="watchCarousel" class="carousel slide" data-bs-ride="carousel">
-      <div class="carousel-inner">
-        <div class="carousel-item active">
-          <div class="row align-items-center">
-
-            <div class="col-lg-6">
-              <img src="./photos/photo-3.jpeg"
-                   class="d-block w-100 rounded"
-                   alt="Watch">
-            </div>
-
-            <div class="col-lg-6 mt-4 mt-lg-0">
-              <h2>RM 72-01</h2>
-              <p class="text-warning">Luxury Automatic Chronograph</p>
-
-              <p>
-                A masterpiece combining cutting-edge engineering
-                with timeless elegance. Crafted with premium materials
-                for exceptional performance.
-              </p>
-
-              <a href="#" class="btn btn-warning">
-                Discover More
-              </a>
-            </div>
-
           </div>
         </div>
 
-        <!-- Watch 2 -->
-        <div class="carousel-item">
-          <div class="row align-items-center">
-
-            <div class="col-lg-6">
-              <img src="./photos/photo-2.jpeg"
-                   class="d-block w-100 rounded"
-                   alt="Watch">
+        <!-- Card 2 -->
+        <div class="col-md-4">
+          <div class="watch-card">
+            <img src="./photos/photo-2.jpeg" alt="Watch">
+            <div class="watch-content">
+              <h4>RM 11-03</h4>
+              <p>Flyback Chronograph</p>
             </div>
-
-            <div class="col-lg-6 mt-4 mt-lg-0">
-              <h2>RM 11-03</h2>
-              <p class="text-warning">Flyback Chronograph</p>
-
-              <p>
-                Inspired by motorsport precision and built
-                for individuals who demand excellence.
-              </p>
-
-              <a href="#" class="btn btn-warning">
-                Discover More
-              </a>
-            </div>
-
           </div>
         </div>
 
-        <!-- Watch 3 -->
-        <div class="carousel-item">
-          <div class="row align-items-center">
-
-            <div class="col-lg-6">
-              <img src="./photos/photo-1.jpeg"
-                   class="d-block w-100 rounded"
-                   alt="Watch">
+        <!-- Card 3 -->
+        <div class="col-md-4">
+          <div class="watch-card">
+            <img src="./photos/photo-3.jpeg" alt="Watch">
+            <div class="watch-content">
+              <h4>RM 67-02</h4>
+              <p>Ultra-Thin Sports Watch</p>
             </div>
+          </div>
+        </div>
 
-            <div class="col-lg-6 mt-4 mt-lg-0">
-              <h2>RM 67-02</h2>
-              <p class="text-warning">Ultra Thin Sports Watch</p>
-
-              <p>
-                Lightweight, sophisticated and engineered
-                for elite athletes and collectors.
-              </p>
-
-              <a href="#" class="btn btn-warning">
-                Discover More
-              </a>
+        <!-- Card 4 -->
+        <div class="col-md-4">
+          <div class="watch-card">
+            <img src="./photos/watch1.jpeg" alt="Watch">
+            <div class="watch-content">
+              <h4>RM 35-03</h4>
+              <p>Rafael Nadal Edition</p>
             </div>
+          </div>
+        </div>
 
+        <!-- Card 5 -->
+        <div class="col-md-4">
+          <div class="watch-card">
+            <img src="./photos/watch2.jpeg" alt="Watch">
+            <div class="watch-content">
+              <h4>RM 65-01</h4>
+              <p>Split Seconds Chronograph</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-md-4">
+          <div class="watch-card">
+            <img src="./photos/watch3.jpeg" alt="Watch">
+            <div class="watch-content">
+              <h4>RM 07-01</h4>
+              <p>Luxury Women's Collection</p>
+            </div>
           </div>
         </div>
 
       </div>
+
+    </div>
+  </section>
+
+
+  <section class="brand-story py-5 bg-black text-white">
+    <div class="container">
+
+      <div class="row align-items-center">
+
+        <!-- Large Image -->
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <img src="./photos/photo-2.jpeg" alt="Brand Story" class="img-fluid story-img rounded">
+        </div>
+
+
+        <div class="col-lg-6">
+          <h2 class="legacy display-5 fw-bold mb-4">
+            A Legacy of Precision
+          </h2>
+
+          <p class="text-secondary mb-4">
+            Since its inception, Richard Mille has pushed the boundaries
+            of watchmaking by combining innovation, engineering, and
+            artistic craftsmanship. Every timepiece is designed to
+            deliver exceptional performance while maintaining timeless elegance.
+          </p>
+
+        
+          <div class="row text-center mt-5">
+
+            <div class="col-4">
+              <h3 class="counter" data-target="25">0</h3>
+              <p>Years</p>
+            </div>
+
+            <div class="col-4">
+              <h3 class="counter" data-target="150">0</h3>
+              <p>Models</p>
+            </div>
+
+            <div class="col-4">
+              <h3 class="counter" data-target="500">0</h3>
+              <p>Experts</p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  
+  <section class="featured-partners py-5 bg-black text-white">
+    <div class="container">
+
+      <div class="text-center mb-5">
+        <h2 class="display-5 fw-bold">Featured Partners</h2>
+        <p class="text-secondary">
+          Athletes and brands who embody excellence.
+        </p>
+      </div>
+
+      <div class="row g-4">
+
+      
+        <div class="col-md-3">
+          <div class="partner-card text-center">
+            <img src="./photos/rafael.png" class="img-fluid rounded" alt="Athlete">
+            <h5 class="mt-3">Rafael Nadal</h5>
+            <p class="text-secondary">Athlete Ambassador</p>
+          </div>
+        </div>
+
+
+        <div class="col-md-3">
+          <div class="partner-card text-center">
+            <img src="./photos/charles.png" class="img-fluid rounded" alt="Athlete">
+            <h5 class="mt-3">Charles Leclerc</h5>
+            <p class="text-secondary">Formula 1 Partner</p>
+          </div>
+        </div>
+
+  
+        <div class="col-md-3">
+          <div class="partner-card text-center">
+            <img src="./photos/ferrari2.jpg" class="img-fluid rounded" alt="Ferrari">
+            <h5 class="mt-3">Ferrari</h5>
+            <p class="text-secondary">Official Brand Partner</p>
+          </div>
+        </div>
 
     
-      <button class="carousel-control-prev"
-              type="button"
-              data-bs-target="#watchCarousel"
-              data-bs-slide="prev">
-
-        <span class="carousel-control-prev-icon"></span>
-      </button>
-
-      <button class="carousel-control-next"
-              type="button"
-              data-bs-target="#watchCarousel"
-              data-bs-slide="next">
-
-        <span class="carousel-control-next-icon"></span>
-      </button>
-
-    </div>
-
-  </div>
-</section>
-
-<!-- Latest News Section -->
-<section class="latest-news py-5 bg-black text-white">
-  <div class="container">
-    <div class="text-center mb-5">
-      <h2 class="display-5 fw-bold">Latest News</h2>
-      <p class="text-secondary">Discover the latest stories from the world of luxury watchmaking.</p>
-    </div>
-
-    <div class="row g-4">
-
-      <div class="col-md-4">
-        <div class="card bg-dark text-white border-0 h-100">
-          <img src="./photos/watch3.jpeg"
-            class="card-img-top" alt="Watch News">
-          <div class="card-body">
-            <small class="text-warning">05 June 2026</small>
-            <h5 class="card-title mt-2">
-              New RM Collection Unveiled at Geneva
-            </h5>
+        <div class="col-md-3">
+          <div class="partner-card text-center">
+            <img src="./photos/mclaren-2.svg" class="img-fluid rounded" alt="McLaren">
+            <h5 class="mt-3">McLaren</h5>
+            <p class="text-secondary">Technology Partner</p>
           </div>
         </div>
-      </div>
 
-      <div class="col-md-4">
-        <div class="card bg-dark text-white border-0 h-100">
-          <img src="./photos/watch2.jpeg"
-            class="card-img-top" alt="Luxury Watch">
-          <div class="card-body">
-            <small class="text-warning">28 May 2026</small>
-            <h5 class="card-title mt-2">
-              The Art of Swiss Watch Craftsmanship
-            </h5>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="card bg-dark text-white border-0 h-100">
-          <img src="./photos/watch3.jpeg"
-            class="card-img-top" alt="Richard Mille">
-          <div class="card-body">
-            <small class="text-warning">20 May 2026</small>
-            <h5 class="card-title mt-2">
-              Ferrari & Richard Mille Continue Partnership
-            </h5>
-          </div>
-        </div>
       </div>
 
     </div>
-  </div>
-</section>
+  </section>
 
 
-<footer class="bg-dark">
-            <div class="">
-                <h2 class="text-white fw-bold text-center"> RICHARD MILLE </h2>
+  <section class="watch-showcase py-5 bg-black text-white">
+    <div class="container">
+
+      <div class="text-center mb-5">
+        <h2 class="display-5 fw-bold">Watch Collection</h2>
+        <p class="text-secondary">Explore our finest luxury timepieces</p>
+      </div>
+
+      <div id="watchCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="row align-items-center">
+
+              <div class="col-lg-6">
+                <img src="./photos/photo-3.jpeg" class="d-block w-100 rounded" alt="Watch">
+              </div>
+
+              <div class="col-lg-6 mt-4 mt-lg-0">
+                <h2>RM 72-01</h2>
+                <p class="text-warning">Luxury Automatic Chronograph</p>
+
+                <p>
+                  A masterpiece combining cutting-edge engineering
+                  with timeless elegance. Crafted with premium materials
+                  for exceptional performance.
+                </p>
+
+                <a href="#" class="btn btn-warning">
+                  Discover More
+                </a>
+              </div>
 
             </div>
-            <div class="foot2Div">
-                <div class="foot2Box">
-                    <div class="h1Div">
-                        <h1>Our Products</h1>
-                    </div>
-                    <div class="listDiv">
-                        <a href="#">Ferrari</a> <br>
-                        <br>
-                        <a href="#">Richard mille </a>
-                    </div>
-                </div>
+          </div>
 
-                <div class="foot2Box">
-                    <div class="h1Div">
-                        <h1>Have a question?</h1>
-                    </div>
-                    <div class="listDiv">
-                        <a href="#">Frequently Asked Questions</a> <br>
-                        <br>
-                        <a href="#">Contact Us</a>
-                    </div>
-                </div>
+      
+          <div class="carousel-item">
+            <div class="row align-items-center">
 
-                <div class="foot2Box">
-                    <div class="h1Div">
-                        <h1>Information</h1>
-                    </div>
-                    <div class="listDiv">
-                        <a href="#">Technical Requirements</a> <br>
-                        <br>
-                        <a href="#">Privacy Policy</a> <br> <br>
-                        <a href="#">Cookie Policy</a> <br> <br>
-                        <a href="#">Legal Aspects</a>
-                    </div>
-                </div>
+              <div class="col-lg-6">
+                <img src="./photos/photo-2.jpeg" class="d-block w-100 rounded" alt="Watch">
+              </div>
 
-                <div class="foot2Box">
-                    <div class="h1Div">
-                        <h1>Follow us on</h1>
-                    </div>
-                    <div class="listDiv">
-                        <a class="lastLogo" style="color: goldenrod;" href="#"><i
-                                class="fa-brands fa-square-facebook"></i> </a>
-                        <a href="#">facebook</a>
-                        <br>
+              <div class="col-lg-6 mt-4 mt-lg-0">
+                <h2>RM 11-03</h2>
+                <p class="text-warning">Flyback Chronograph</p>
 
-                        <a class="lastLogo" style="color: goldenrod;" href="#"><i class="fa-brands fa-instagram"></i>
-                        </a>
-                        <a href="#">instagram</a>
-                        <br>
+                <p>
+                  Inspired by motorsport precision and built
+                  for individuals who demand excellence.
+                </p>
 
-                        <a class="lastLogo" style="color: goldenrod;" href="#"><i class="fa-brands fa-youtube"></i> </a>
-                        <a href="#">YouTube</a>
+                <a href="#" class="btn btn-warning">
+                  Discover More
+                </a>
+              </div>
 
-                    </div>
-                </div>
             </div>
-            <i class="bi bi-1-circle"></i>
-        </footer>
+          </div>
+
+      
+          <div class="carousel-item">
+            <div class="row align-items-center">
+
+              <div class="col-lg-6">
+                <img src="./photos/photo-1.jpeg" class="d-block w-100 rounded" alt="Watch">
+              </div>
+
+              <div class="col-lg-6 mt-4 mt-lg-0">
+                <h2>RM 67-02</h2>
+                <p class="text-warning">Ultra Thin Sports Watch</p>
+
+                <p>
+                  Lightweight, sophisticated and engineered
+                  for elite athletes and collectors.
+                </p>
+
+                <a href="#" class="btn btn-warning">
+                  Discover More
+                </a>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
 
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="Main.js"></script>
+        <button class="carousel-control-prev" type="button" data-bs-target="#watchCarousel" data-bs-slide="prev">
+
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#watchCarousel" data-bs-slide="next">
+
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+
+    </div>
+  </section>
+
+  
+  <section class="latest-news py-5 bg-black text-white">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="display-5 fw-bold">Latest News</h2>
+        <p class="text-secondary">Discover the latest stories from the world of luxury watchmaking.</p>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="card bg-dark text-white border-0 h-100">
+            <img src="./photos/watch1.jpeg" class="card-img-top" alt="Watch News">
+            <div class="card-body">
+              <small class="text-warning">05 June 2026</small>
+              <h5 class="card-title mt-2">
+                New RM Collection Unveiled at Geneva
+              </h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card bg-dark text-white border-0 h-100">
+            <img src="./photos/watch2.jpeg" class="card-img-top" alt="Luxury Watch">
+            <div class="card-body">
+              <small class="text-warning">28 May 2026</small>
+              <h5 class="card-title mt-2">
+                The Art of Swiss Watch Craftsmanship
+              </h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card bg-dark text-white border-0 h-100">
+            <img src="./photos/watch3.jpeg" class="card-img-top" alt="Richard Mille">
+            <div class="card-body">
+              <small class="text-warning">20 May 2026</small>
+              <h5 class="card-title mt-2">
+                Ferrari & Richard Mille Continue Partnership
+              </h5>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-black text-white pt-5 pb-4">
+    <div class="container">
+
+      <div class="row g-4">
+
+        <!-- Company -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="text-warning mb-4">Company</h5>
+
+          <a href="#" class="footer-link d-block mb-2">
+            About Us
+          </a>
+
+          <a href="#" class="footer-link d-block mb-2">
+            Heritage
+          </a>
+
+          <a href="#" class="footer-link d-block mb-2">
+            Craftsmanship
+          </a>
+
+          <a href="#" class="footer-link d-block">
+            Contact
+          </a>
+        </div>
+
+      
+        <div class="col-lg-3 col-md-6">
+          <h5 class="text-warning mb-4">Collections</h5>
+
+          <a href="#" class="footer-link d-block mb-2">
+            RM 72-01
+          </a>
+
+          <a href="#" class="footer-link d-block mb-2">
+            RM 11-03
+          </a>
+
+          <a href="#" class="footer-link d-block mb-2">
+            RM 67-02
+          </a>
+
+          <a href="#" class="footer-link d-block">
+            View All
+          </a>
+        </div>
+
+        <!-- Social -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="text-warning mb-4">Follow Us</h5>
+
+          <a href="#" class="footer-link d-block mb-2">
+            <i class="fa-brands fa-square-facebook me-2"></i>
+            Facebook
+          </a>
+
+          <a href="#" class="footer-link d-block mb-2">
+            <i class="fa-brands fa-instagram me-2"></i>
+            Instagram
+          </a>
+
+          <a href="#" class="footer-link d-block mb-2">
+            <i class="fa-brands fa-youtube me-2"></i>
+            YouTube
+          </a>
+
+          <a href="#" class="footer-link d-block">
+            <i class="fa-brands fa-linkedin me-2"></i>
+            LinkedIn
+          </a>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="text-warning mb-4">
+            Newsletter
+          </h5>
+
+          <p class="text-secondary small">
+            Subscribe for the latest collections,
+            events and exclusive updates.
+          </p>
+
+          <form>
+            <div class="input-group">
+              <input type="email" class="form-control " placeholder="Your Email" >
+
+              <button class="btn btn-warning" type="submit">
+
+                Subscribe
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+
+      <hr class="my-4">
+
+      <div class="text-center text-secondary">
+        © 2026 Richard Mille. All Rights Reserved.
+      </div>
+
+    </div>
+  </footer>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="Main.js"></script>
 </body>
+
 </html>

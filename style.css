@@ -1,6 +1,5 @@
 
 
-/* ---------- Reset & Base ---------- */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
@@ -154,55 +153,6 @@ a { text-decoration: none; color: inherit; }
 .hamburger-btn.open span:nth-child(2) { opacity: 0; }
 .hamburger-btn.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); background: var(--gold); }
 
-
-/* ---------- Search Bar ---------- */
-/* .search-bar {
-  /* position: absolute;
-  bottom: 0; left: 0; right: 0;
-  transform: translateY(100%);
-  background: var(--glass-scroll);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  border-top: 1px solid var(--gold-dim);
-  display: flex;
-  align-items: center;
-  padding: 0 40px;
-  height: 52px;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity var(--transition);
-} */ */
-
-/* .search-bar.active {
-  opacity: 1;
-  pointer-events: all;
-}
-
-.search-bar input {
-  flex: 1;
-  background: none;
-  border: none;
-  outline: none;
-  color: var(--white);
-  font-family: var(--font-body);
-  font-size: 0.8rem;
-  letter-spacing: 0.1em;
-  caret-color: var(--gold);
-} */
-
-.search-bar input::placeholder { color: rgba(255,255,255,0.35); }
-
-.search-close {
-  background: none;
-  border: none;
-  color: rgba(255,255,255,0.5);
-  cursor: pointer;
-  font-size: 0.85rem;
-  transition: color var(--transition);
-}
-.search-close:hover { color: var(--gold); }
-
-
 .mobile-overlay {
   position: fixed;
   inset: 0;
@@ -225,7 +175,7 @@ a { text-decoration: none; color: inherit; }
   transform: translateY(0);
 }
 
-/* Decorative gold border */
+
 .mobile-overlay::before {
   content: '';
   position: absolute;
@@ -290,7 +240,7 @@ a { text-decoration: none; color: inherit; }
   z-index: 0;
 }
 
-/* Dark gradient overlay */
+
 .hero::after {
   content: '';
   position: absolute;
@@ -366,17 +316,6 @@ a { text-decoration: none; color: inherit; }
     font-family: Arial, sans-serif;
 }
 
-.hero video {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    min-width: 100%;
-    min-height: 100%;
-    transform: translate(-50%, -50%);
-    object-fit: cover;
-    z-index: -2;
-}
-
 
 .hero::before {
     content: "";
@@ -431,145 +370,7 @@ a { text-decoration: none; color: inherit; }
     }
 }
 
-____________________________________________
-
- footer{
-    background-color: #0a0a0a;
-    width: 100%;
-    height: 95vh;
-    background-color: black;
-    margin-top: 10rem;
-}
-footer .footLogo{
-    /* border: 1px solid blue; */
-    width: 9%;
-    margin: 2rem auto;
-    height: 10vh;
-}
-footer .foot2Div{
-    /* border: 1px solid red; */
-    margin-top: 3rem;
-    height: 50vh;
-    width: 100%;
-    display: flex;
-
-}
-footer .foot2Box{
-    /* border: 1px solid blue; */
-    width: 20%;
-    height: 100%;
-    margin-left: 3rem;
-
-}
-.foot2Box .h1Div{
-    border: 1px solid goldenrod;
-    width: 100%;
-    height: 10vh;
-    align-content: center;
-    border-top: none;
-    border-left: none;
-    border-right: none;
-    margin-bottom: 2rem;
-    
-
-}
-.h1Div h1{
-    color: rgba(218, 165, 32, 0.774);
-    font-size: 1.7rem; 
-}
-.foot2Box .listDiv{
-    /* border: 1px solid white; */
-    width: 100%;
-    height: 70%;
-}
-.foot2Box  .listDiv a{
-    text-decoration: none;
-    color: white;
-    /* border: 1px solid red; */
-
-
-}
-.foot2Box a{
-  color: #0a0a0a;
-}
-.foot2Box a:hover{
-    color: goldenrod;
-}
-
-.lastLogo{
-    font-size: 1.5rem;
-    color: rgba(218, 165, 32, 0.678);
-}
-footer .foot3Div{
-    /* border: 1px solid yellow; */
-    width: 100%;
-    margin-top: 1rem;
-    height: 20%;
-
-}
-.foot3Div .div31{
-    /* border: 1px solid red; */
-    color: rgb(77, 74, 74);
-    text-align: center;
-}
-
-.foot3Div{
-    color: rgb(80, 77, 77);
-
-}
-.foot3Div .div32{
-    /* border: 1px solid rgb(30, 27, 214); */
-    height: 70%;
-    align-content: end;
-    font-size: 0.9rem;
-    width: 100%;
-    display: flex;
-    align-items: end;
-
-    
-}
-.div32 .goldText{
-    color: goldenrod;
-    font-size: 1.2rem;
-    /* border: 1px solid rebeccapurple; */
-    width: 23%;
-}
-.div32 img{
-    width: 7%;
-    background-color: white;
-    /* border: 1px solid red; */
-}
-.div32 .firstDiv{
-    /* border: 1px solid white; */
-    width: 22%;
-    margin-right: 7rem;
-}
-.div32 .nonveg{
-    width: 20%;
-    /* border: 1px solid red; */
-    /* border: 1px solid white; */
-    font-size: 1rem;
-}
-.div32 .lastIcon{
-    background-color: black;
-    height: 1.2rem;
-    margin-bottom: 0.4rem;
-    margin-right: 1rem;
-    width: 5%;
-    /* border: 1px solid red; */
-}
-
-.div32 a{
-    font-size: 1rem;
-}
-.div32 .tictac{
-    background-color: black;
-    height: 2rem;
-    margin-bottom: 0.4rem;
-    margin-right: 1rem;
-    width: 3%;
-
-}                                               
+                                              
 
 .latest-news{
     background:#000;
@@ -610,4 +411,216 @@ footer .foot3Div{
 .carousel-control-prev,
 .carousel-control-next{
     width:5%;
+}
+
+
+.featured-partners{
+    background:#111;
+}
+
+.partner-card{
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:12px;
+    transition:all .4s ease;
+    cursor:pointer;
+}
+
+.partner-card img{
+    height:280px;
+    width:100%;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.partner-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 30px rgba(218,165,32,.3);
+}
+
+.partner-card:hover img{
+    transform:scale(1.05);
+}
+
+.partner-card h5{
+    color:goldenrod;
+    margin-top:15px;
+}
+
+
+.brand-story{
+    background:#000;
+}
+
+.story-img{
+    width:100%;
+    height:600px;
+    object-fit:cover;
+}
+
+.brand-story h2{
+    color:#fff;
+}
+
+.counter{
+    color:goldenrod;
+    font-size:3rem;
+    font-weight:bold;
+}
+
+.featured-collection{
+    background:#111;
+}
+
+.watch-card{
+    background:#1b1b1b;
+    border-radius:15px;
+    overflow:hidden;
+    transition:all .4s ease;
+    cursor:pointer;
+}
+
+.watch-card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.watch-content{
+    padding:20px;
+}
+
+.watch-content h4{
+    color:goldenrod;
+    margin-bottom:10px;
+}
+
+.watch-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 15px 35px rgba(218,165,32,.3);
+}
+
+.watch-card:hover img{
+    transform:scale(1.08);
+}
+
+/* Theme body */
+
+body{
+    opacity:0;
+    transform:translateY(20px);
+    transition:all .8s ease;
+}
+
+body.page-loaded{
+    opacity:1;
+    transform:translateY(0);
+}
+
+body.light-theme{
+    background:#f8f9fa;
+    color:#212529;
+}
+
+body.light-theme .site-header{
+    background:#fff;
+}
+
+body.light-theme .desktop-nav a{
+    color:#212529;
+}
+body.light-theme .brand-story h2{
+  color: #000;
+}
+
+body.light-theme .watch-card,
+body.light-theme .partner-card,
+body.light-theme .card{
+    background:#fff !important;
+    color:#212529 !important;
+}
+
+body.light-theme .featured-collection,
+body.light-theme .featured-partners,
+body.light-theme .brand-story,
+body.light-theme .watch-showcase,
+body.light-theme .latest-news{
+    background:white !important;
+    color:#070809 !important;
+}
+
+/* Light Theme Footer */
+
+body.light-theme footer{
+    background:#ffffff !important;
+}
+
+body.light-theme .foot2Box .listDiv a{
+    color:#212529 !important;
+}
+
+body.light-theme .h1Div h1{
+    color:#c9a84c !important;
+}
+
+body.light-theme .foot3Div{
+    color:#666 !important;
+}
+
+body.light-theme .lastLogo{
+    color:#c9a84c !important;
+}
+body.light-theme a{
+  color: #070809;
+}
+body.light-theme input::placeholder{
+  color: white;
+}
+.footer-link{
+    color:#ddd;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.footer-link:hover{
+    color:goldenrod;
+}
+
+footer .form-control{
+    background:#1a1a1a;
+    border:none;
+    color:white;
+}
+
+footer .form-control:focus{
+    background:#1a1a1a;
+    color:white;
+    box-shadow:none;
+}
+
+/* Light Theme Header Fix */
+
+body.light-theme .icon-btn{
+    color: #212529 !important;
+}
+
+body.light-theme .icon-btn:hover{
+    color: #c9a84c !important;
+}
+
+body.light-theme .hamburger-btn span{
+    background: #212529 !important;
+}
+
+body.light-theme .logo{
+    color: #212529 !important;
+}
+
+body.light-theme .desktop-nav a{
+    color: #212529 !important;
+}
+
+body.light-theme .desktop-nav a:hover{
+    color: #c9a84c !important;
 }
